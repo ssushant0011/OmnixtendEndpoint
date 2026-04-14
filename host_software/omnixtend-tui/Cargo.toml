@@ -29,5 +29,5 @@ human_bytes = "0.4.2"
 better-panic = "0.3.0"
 parking_lot = "0.12.1"
 textwrap = "0.16.0"
-time = {version = "0.3.22", features = ["formatting", "local-offset", "macros"]}
+time = {version = "0.3.47", features = ["formatting", "local-offset", "macros"]}
 ratatui = "0.26.1"
